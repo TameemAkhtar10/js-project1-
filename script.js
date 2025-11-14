@@ -19,3 +19,4 @@ dec.addEventListener('click', function  () {
     tamim--;
     h1.innerHTML = tamim;
 });
+
